@@ -1,0 +1,22 @@
+channel:
+  name: "AI & Tech Pulse / Günlük AI Nabzı"
+  handle_en: "@AIPulseDaily"
+  handle_tr: "@YapayZekaNabzi"
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  scenes_count: 5
+
+tts:
+  gemini_voice_en: "Puck"
+  gemini_voice_tr: "Puck"
+  edge_voice_en: "en-US-AndrewMultilingualNeural"
+  edge_voice_tr: "tr-TR-AhmetNeural"
+
+visual:
+  style_suffix: >
+    sleek futuristic tech editorial illustration, glowing cyan and electric violet
+    neon accents, dark obsidian laboratory backdrop, hyper-detailed 8k octane render,
+    vertical 9:16, no text, no watermark, no logos
